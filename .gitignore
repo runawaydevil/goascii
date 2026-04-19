@@ -1,0 +1,7 @@
+pic2html
+pic2html.exe
+*.test
+*.out
+
+.DS_Store
+Thumbs.db
